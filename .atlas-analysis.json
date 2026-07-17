@@ -1,0 +1,75 @@
+{
+  "projectType": "general",
+  "projectName": "Victory Images",
+  "projectDescription": "Professional sports photography for athletes, teams, and families — capturing action moments from basketball, football, soccer, lacrosse, hockey, baseball, and more.",
+  "theme": "almond",
+  "primaryColor": "#ef7025",
+  "lightColor": "#eec9bc",
+  "darkColor": "#4fa1ab",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Welcome",
+        "groups": [
+          {
+            "group": "About",
+            "pages": [
+              "introduction",
+              "about"
+            ]
+          },
+          {
+            "group": "Services",
+            "pages": [
+              "services/overview",
+              "services/individual",
+              "services/team",
+              "services/tournament"
+            ]
+          },
+          {
+            "group": "Gallery",
+            "pages": [
+              "gallery/overview",
+              "gallery/basketball",
+              "gallery/football",
+              "gallery/soccer",
+              "gallery/lacrosse",
+              "gallery/hockey",
+              "gallery/baseball"
+            ]
+          },
+          {
+            "group": "Booking & Pricing",
+            "pages": [
+              "booking/pricing",
+              "booking/how-to-book",
+              "booking/faq"
+            ]
+          },
+          {
+            "group": "Contact",
+            "pages": [
+              "contact"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Individual athlete photography sessions",
+    "Team photography packages",
+    "Tournament and game-day coverage",
+    "Multi-sport coverage: basketball, football, soccer, lacrosse, hockey, baseball",
+    "Fast delivery of professional-quality photos",
+    "Mobile-friendly online booking",
+    "Custom quotes for teams and tournaments"
+  ],
+  "publicApiSurface": [
+    "Book a Session form (name, email, phone, sport, team name, date, message)",
+    "Pricing tiers: Individual ($40+), Team (contact), Tournament (custom quote)",
+    "Contact channels: Instagram, Email, Phone",
+    "Photo gallery by sport"
+  ]
+}
